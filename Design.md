@@ -5,7 +5,7 @@
 == Tray menu ==
 * 프로그램 시작하면 트레이 아이콘만 뜬다.
   * 트레이 아이콘에서 오른쪽 클릭하면 메뉴를 보여준다.
-    * https://github.com/liush79/split-window/tree/master/misc/wiki-image/traymenu.jpg
+    * ![](https://github.com/liush79/split-window/tree/master/misc/wiki-image/traymenu.jpg)
   * When push Ctrl 은 컨트롤을 누른상태로 드래그했을때 어떤 모양으로 창을 배치할지 선택한다는 의미이다.
   * 나머지 메뉴들도 같은 의미, Ctrl, Alt, Ctrl+Alt의 총 3가지 화면 배치를 이용할 수 있다. 
   * Settings... 는 아직 생각중.. 디테일 설정..같은거 하면 좋을거같음.
@@ -35,6 +35,6 @@
 = Usage =
 
 * 화면을 적당히 아래처럼 분리한 후 저장했다고 하면 
-  * https://github.com/liush79/split-window/tree/master/misc/wiki-image/splitwindow.jpg
+  * ![](https://github.com/liush79/split-window/tree/master/misc/wiki-image/splitwindow.jpg)
 * 익스플로러를 띄우고 컨트롤을 누른 상태로 3 번 영역으로 드래그 한 경우 아래 그림처럼 3번 영역에 익스플로러가 위치하게된다.
-  * https://github.com/liush79/split-window/tree/master/misc/wiki-image/splitwindow2.jpg
+  * ![](https://github.com/liush79/split-window/tree/master/misc/wiki-image/splitwindow2.jpg)
