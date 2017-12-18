@@ -5,7 +5,7 @@
 ### Tray menu
 * 프로그램 시작하면 트레이 아이콘만 뜬다.
   * 트레이 아이콘에서 오른쪽 클릭하면 메뉴를 보여준다.
-    * ![traymenu.jpg](https://github.com/liush79/split-window/tree/master/misc/wiki-image/traymenu.jpg)
+    * ![traymenu](https://github.com/liush79/split-window/tree/master/misc/wiki-image/traymenu.jpg)
   * When push Ctrl 은 컨트롤을 누른상태로 드래그했을때 어떤 모양으로 창을 배치할지 선택한다는 의미이다.
   * 나머지 메뉴들도 같은 의미, Ctrl, Alt, Ctrl+Alt의 총 3가지 화면 배치를 이용할 수 있다. 
   * Settings... 는 아직 생각중.. 디테일 설정..같은거 하면 좋을거같음.
@@ -22,7 +22,7 @@
   * save 버튼: 이 버튼을 누르면 현재 모든 설정을 cfg 파일에 저장하고 모든 윈도우가 사라진다. 
     * cfg파일은 첫문자가 # 이면 comment로 인식.. 또한 comment는 키워드로도 활용
     * split_window.cfg sample
-` # CTRL
+`` # CTRL
 # coordinate
 0,0,840,1050
 841,0,839,525
@@ -30,7 +30,7 @@
 # ALT
 # coordinate
 0,0,840,1050
-`
+``
 
 ### Usage
 * 화면을 적당히 아래처럼 분리한 후 저장했다고 하면 
