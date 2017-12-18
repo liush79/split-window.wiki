@@ -6,6 +6,6 @@
   * 설정을 시작하면 왼쪽 그림처럼 수직으로 나눌지 수평으로 나눌지.. 선택하는 화면이 전체화면으로 반투명하게 나온다. 
   * 여기서 수직으로 나누는 버튼을 누르면 두번째 그림처럼 나뉘어 지고
   * 두번째 그림에서 오른쪽 화면에서 수평으로 나누는 버튼을 누르면 세번째 그림처럼 화면이 나뉘어 진다.
-  * http://split-window.googlecode.com/svn/wiki/images/mockup1.jpg
+  * https://github.com/liush79/split-window/tree/master/misc/wiki-image/mockup1.jpg
 * 화면을 나눌때는 좌표들을 메모리에 기억하고 있다가 설정을 완료하면 cfg파일을 하나 생성해서 저장한다.
   * 좌표를 저장할때는 left-top 좌표와 윈도우 크기를 기억하면 되겠다.
