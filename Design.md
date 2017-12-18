@@ -22,7 +22,7 @@
   * save 버튼: 이 버튼을 누르면 현재 모든 설정을 cfg 파일에 저장하고 모든 윈도우가 사라진다. 
     * cfg파일은 첫문자가 # 이면 comment로 인식.. 또한 comment는 키워드로도 활용
     * split_window.cfg sample
-` # CTRL
+``` # CTRL
 # coordinate
 0,0,840,1050
 841,0,839,525
@@ -30,7 +30,7 @@
 # ALT
 # coordinate
 0,0,840,1050
-`
+```
 
 ### Usage
 * 화면을 적당히 아래처럼 분리한 후 저장했다고 하면 
