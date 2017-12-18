@@ -5,8 +5,7 @@
 ### Tray menu
 * 프로그램 시작하면 트레이 아이콘만 뜬다.
   * 트레이 아이콘에서 오른쪽 클릭하면 메뉴를 보여준다.
-    * [[misc/wiki-image/traymenu.jpg]]
-    * ![traymenu](https://github.com/liush79/split-window/tree/master/misc/wiki-image/traymenu.jpg)
+    * ![traymenu.jpg](https://github.com/liush79/split-window/tree/master/misc/wiki-image/traymenu.jpg)
   * When push Ctrl 은 컨트롤을 누른상태로 드래그했을때 어떤 모양으로 창을 배치할지 선택한다는 의미이다.
   * 나머지 메뉴들도 같은 의미, Ctrl, Alt, Ctrl+Alt의 총 3가지 화면 배치를 이용할 수 있다. 
   * Settings... 는 아직 생각중.. 디테일 설정..같은거 하면 좋을거같음.
