@@ -34,6 +34,6 @@
 
 ### Usage
 * 화면을 적당히 아래처럼 분리한 후 저장했다고 하면 
-  * [[https://github.com/liush79/split-window/tree/master/misc/wiki-image/splitwindow.jpg|alt=splitwindow]
+  * [[https://github.com/liush79/split-window/tree/master/misc/wiki-image/splitwindow.jpg|alt=splitwindow]]
 * 익스플로러를 띄우고 컨트롤을 누른 상태로 3 번 영역으로 드래그 한 경우 아래 그림처럼 3번 영역에 익스플로러가 위치하게된다.
-  * [[https://github.com/liush79/split-window/tree/master/misc/wiki-image/splitwindow2.jpg|alt=splitwindow2]
+  * [[https://github.com/liush79/split-window/tree/master/misc/wiki-image/splitwindow2.jpg|alt=splitwindow2]]
